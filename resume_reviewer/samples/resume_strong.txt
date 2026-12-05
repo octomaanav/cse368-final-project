@@ -1,0 +1,11 @@
+Jane Doe
+B.S. Computer Science, State University, 2025
+
+Skills: Python, SQL, Git, Flask, Docker, data structures, algorithms
+
+Projects:
+- Campus Events API: Built a REST API in Flask with a PostgreSQL database; wrote pytest unit tests; containerized with Docker.
+- Sentiment classifier: Trained a scikit-learn model on movie reviews in Python.
+
+Experience:
+- Software Engineering Intern, Acme Corp (Summer 2024): Fixed bugs and added endpoints to a Python service, collaborating with a team of 5 using Git pull requests.
