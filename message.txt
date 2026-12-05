@@ -1,0 +1,144 @@
+treamlit as the GUI with FastAPI as the backend fits these requirements well. It meets 3.6 (a GUI, not CLI-only), and it reuses the FastAPI + Ollama setup from before. Here's a structure that covers 3.1 completely: paste text or upload a file for both the resume and the job description, with PDF, TXT and DOCX support.
+
+Project layout
+resume-matcher/
+├── backend/
+│   ├── main.py        # FastAPI endpoints
+│   ├── extract.py     # PDF/TXT/DOCX → text
+│   └── llm.py         # Ollama calls (your notebook logic goes here)
+├── ui.py              # Streamlit frontend
+└── requirements.txt   # fastapi uvicorn python-multipart ollama pypdf python-docx streamlit requests
+backend/extract.py: file → text (requirement 3.1)
+python
+import io
+from pypdf import PdfReader
+from docx import Document
+
+def extract_text(filename: str, data: bytes) -> str:
+    ext = filename.lower().rsplit(".", 1)[-1]
+    if ext == "pdf":
+        reader = PdfReader(io.BytesIO(data))
+        return "\n".join(page.extract_text() or "" for page in reader.pages)
+    if ext == "docx":
+        doc = Document(io.BytesIO(data))
+        return "\n".join(p.text for p in doc.paragraphs)
+    if ext == "txt":
+        return data.decode("utf-8", errors="ignore")
+    raise ValueError(f"Unsupported file type: .{ext}")
+backend/llm.py: the Ollama part
+python
+import json
+from ollama import AsyncClient
+
+client = AsyncClient(host="http://localhost:11434")
+MODEL = "llama3.2"
+
+PROMPT = """You are an experienced technical recruiter. Compare the resume to the job description.
+Respond ONLY with JSON containing:
+  "score": integer 0-100,
+  "matched_skills": list of strings,
+  "missing_skills": list of strings,
+  "summary": short paragraph
+
+RESUME:
+{resume}
+
+JOB DESCRIPTION:
+{jd}
+"""
+
+async def analyze(resume: str, jd: str) -> dict:
+    resp = await client.chat(
+        model=MODEL,
+        messages=[{"role": "user", "content": PROMPT.format(resume=resume, jd=jd)}],
+        format="json",                    # makes Ollama return valid JSON
+        options={"temperature": 0},       # more consistent scores
+    )
+    return json.loads(resp["message"]["content"])
+
+Replace this prompt with whatever your notebook already does.
+
+backend/main.py: one endpoint that accepts text or files
+python
+from fastapi import FastAPI, File, Form, UploadFile, HTTPException
+from .extract import extract_text
+from . import llm
+
+app = FastAPI()
+
+async def resolve(text: str, file: UploadFile | None, label: str) -> str:
+    if file is not None and file.filename:
+        try:
+            text = extract_text(file.filename, await file.read())
+        except ValueError as e:
+            raise HTTPException(400, str(e))
+    if not text.strip():
+        raise HTTPException(400, f"No {label} provided (or the file had no readable text).")
+    return text
+
+@app.post("/analyze")
+async def analyze(
+    resume_text: str = Form(""),
+    jd_text: str = Form(""),
+    resume_file: UploadFile | None = File(None),
+    jd_file: UploadFile | None = File(None),
+):
+    resume = await resolve(resume_text, resume_file, "resume")
+    jd = await resolve(jd_text, jd_file, "job description")
+    return await llm.analyze(resume, jd)
+ui.py: Streamlit GUI (requirement 3.6)
+python
+import requests
+import streamlit as st
+
+API = "http://localhost:8000"
+st.set_page_config(page_title="Resume Matcher", layout="wide")
+st.title("Resume ↔ Job Description Matcher")
+
+def input_block(col, label, key):
+    with col:
+        st.subheader(label)
+        mode = st.radio("Input method", ["Paste text", "Upload file"],
+                        key=f"{key}_mode", horizontal=True)
+        if mode == "Paste text":
+            return st.text_area("Text", height=300, key=f"{key}_text"), None
+        return "", st.file_uploader("PDF, TXT, or DOCX",
+                                    type=["pdf", "txt", "docx"], key=f"{key}_file")
+
+left, right = st.columns(2)
+resume_text, resume_file = input_block(left, "Resume", "resume")
+jd_text, jd_file = input_block(right, "Job Description", "jd")
+
+if st.button("Analyze", type="primary"):
+    files = {}
+    if resume_file:
+        files["resume_file"] = (resume_file.name, resume_file.getvalue())
+    if jd_file:
+        files["jd_file"] = (jd_file.name, jd_file.getvalue())
+
+    with st.spinner("Analyzing with local LLM..."):
+        r = requests.post(f"{API}/analyze",
+                          data={"resume_text": resume_text, "jd_text": jd_text},
+                          files=files or None, timeout=300)
+
+    if not r.ok:
+        st.error(r.json().get("detail", r.text))
+    else:
+        res = r.json()
+        st.metric("Match score", f"{res.get('score', '?')}/100")
+        c1, c2 = st.columns(2)
+        c1.markdown("**Matched skills**\n\n" + "\n".join(f"- {s}" for s in res.get("matched_skills", [])))
+        c2.markdown("**Missing skills**\n\n" + "\n".join(f"- {s}" for s in res.get("missing_skills", [])))
+        st.write(res.get("summary", ""))
+Running it (three terminals)
+bash
+ollama serve
+uvicorn backend.main:app --reload     # run from the resume-matcher/ folder
+streamlit run ui.py                    # opens in the browser
+Things to watch for
+Scanned PDFs are images with no text layer, so pypdf gets nothing back from them. The backend handles this by returning a "no readable text" error instead of sending an empty prompt. That kind of edge case is worth mentioning in your report.
+python-multipart is required. FastAPI needs it for Form/File and fails at startup without it.
+Small models sometimes leave out JSON keys, which is why the UI uses .get(). If the output is unreliable, try a bigger model such as llama3.1:8b or qwen2.5:7b.
+Streamlit alone would also meet 3.6. You could call extract_text and llm.analyze directly from ui.py and skip FastAPI. The split version is more work, but it separates frontend and backend cleanly, which looks good in a project write-up.
+
+This code is a starting skeleton. The real substance for grading will probably come from the other spec sections (3.2–3.5: scoring, feedback and so on). If you paste those, I can help you work out how the prompt and the output fields should map to them.
