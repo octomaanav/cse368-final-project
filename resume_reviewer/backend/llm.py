@@ -49,7 +49,7 @@ def is_ready() -> bool:
 
 
 def chat(prompt: str, system: str | None = None, options: dict | None = None,
-         json_mode: bool = False) -> str:
+         json_mode: bool = False, schema: dict | None = None) -> str:
     """Send a prompt (and optional system prompt) to the model; return its reply text.
 
     json_mode=True tells Ollama to only produce valid JSON.
@@ -69,7 +69,9 @@ def chat(prompt: str, system: str | None = None, options: dict | None = None,
         "think": False,   # skip Qwen3's reasoning output
         "options": {**DEFAULT_OPTIONS, **(options or {})},
     }
-    if json_mode:
+    if schema:
+        body["format"] = schema   # structured output: forces this JSON shape
+    elif json_mode:
         body["format"] = "json"   # makes Ollama return valid JSON
 
     try:
