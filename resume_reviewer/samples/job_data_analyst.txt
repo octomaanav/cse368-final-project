@@ -1,0 +1,18 @@
+Junior Data Analyst
+
+Responsibilities:
+- Clean, analyze, and visualize business data.
+- Build dashboards and reports for stakeholders.
+- Write SQL queries to extract data from relational databases.
+- Run A/B test analyses and summarize the findings for non-technical teams.
+
+Requirements:
+- Bachelor's degree in Statistics, Economics, Mathematics, Computer Science, or a related field.
+- Proficiency in SQL and Excel.
+- Experience with Python (pandas) for data analysis.
+- Experience with a BI tool such as Tableau or Power BI.
+- Strong written communication skills.
+
+Preferred:
+- Knowledge of statistics and A/B testing.
+- Experience with Looker.

@@ -1,0 +1,11 @@
+Priya Natarajan
+B.S. Economics, Minor in Statistics, Lakeside University, 2025
+
+Skills: SQL (PostgreSQL), Excel (pivot tables, VLOOKUP), Python (pandas, matplotlib), Tableau, statistics
+
+Experience:
+- Data Analytics Intern, Greenleaf Grocers (Summer 2024): Wrote SQL queries to pull weekly sales data; built a Tableau dashboard used by 3 store managers; cleaned inconsistent product records in Excel.
+- Research Assistant, Lakeside University Economics Dept (2023-2025): Analyzed survey data in Python with pandas; produced charts with matplotlib for a faculty paper.
+
+Projects:
+- Coffee Shop Sales Analysis: Explored 12 months of transaction data in a Jupyter notebook and presented findings on peak hours to the shop owner.

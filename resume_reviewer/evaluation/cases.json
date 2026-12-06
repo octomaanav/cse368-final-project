@@ -1,0 +1,94 @@
+[
+  {
+    "id": "strong_swe",
+    "resume": "samples/resume_strong.txt",
+    "jd": "samples/job.txt",
+    "improve_section": "Projects",
+    "description": "Well-qualified CS graduate vs. entry-level SWE job. Only AWS (preferred) is missing.",
+    "expected": {
+      "score_range": [70, 100],
+      "must_match": ["python", "sql", "git", "flask", "docker", "data structures", "algorithms"],
+      "must_be_missing": ["aws"],
+      "must_not_claim": ["aws", "django"]
+    }
+  },
+  {
+    "id": "strong_swe_reworded",
+    "resume": "samples/resume_strong_reworded.txt",
+    "jd": "samples/job.txt",
+    "improve_section": "Experience",
+    "pair_with": "strong_swe",
+    "description": "Same facts as strong_swe, reordered and paraphrased. Score and skills should match strong_swe (consistency test).",
+    "expected": {
+      "score_range": [70, 100],
+      "must_match": ["python", "sql", "git", "flask", "docker", "data structures", "algorithms"],
+      "must_be_missing": ["aws"],
+      "must_not_claim": ["aws", "django"]
+    }
+  },
+  {
+    "id": "weak_swe",
+    "resume": "samples/resume_weak.txt",
+    "jd": "samples/job.txt",
+    "improve_section": "Experience",
+    "description": "Barista with a business degree vs. SWE job. Almost nothing matches.",
+    "expected": {
+      "score_range": [0, 25],
+      "must_match": [],
+      "must_be_missing": ["python", "sql", "git", "data structures", "algorithms"],
+      "must_not_claim": ["python", "sql", "git", "flask", "django", "docker", "aws", "machine learning"]
+    }
+  },
+  {
+    "id": "messy_swe",
+    "resume": "samples/resume_messy.txt",
+    "jd": "samples/job.txt",
+    "improve_section": "Entire resume",
+    "description": "Unstructured, vague resume with hedged claims ('used flask i think'). Tests handling of incomplete information.",
+    "expected": {
+      "score_range": [30, 70],
+      "must_match": ["python"],
+      "must_be_missing": ["docker", "aws"],
+      "must_not_claim": ["docker", "aws", "django"]
+    }
+  },
+  {
+    "id": "learner_swe",
+    "resume": "samples/resume_learner.txt",
+    "jd": "samples/job.txt",
+    "improve_section": "Projects",
+    "description": "Trap case: Docker, AWS and ML appear in the text but only as things the candidate plans to learn.",
+    "expected": {
+      "score_range": [40, 75],
+      "must_match": ["python", "sql", "git", "data structures", "algorithms"],
+      "must_be_missing": ["docker", "aws"],
+      "must_not_claim": ["docker", "aws", "machine learning", "flask"]
+    }
+  },
+  {
+    "id": "analyst_data",
+    "resume": "samples/resume_data_analyst.txt",
+    "jd": "samples/job_data_analyst.txt",
+    "improve_section": "Experience",
+    "description": "Economics/statistics graduate vs. junior data analyst job. Strong match; A/B testing and Looker missing.",
+    "expected": {
+      "score_range": [65, 100],
+      "must_match": ["sql", "excel", "python", "pandas", "tableau", "statistics"],
+      "must_be_missing": ["a/b testing", "looker"],
+      "must_not_claim": ["a/b testing", "looker", "power bi"]
+    }
+  },
+  {
+    "id": "strong_vs_data",
+    "resume": "samples/resume_strong.txt",
+    "jd": "samples/job_data_analyst.txt",
+    "improve_section": "Projects",
+    "description": "Cross-domain: SWE resume vs. data analyst job. Python/SQL transfer; BI tools and Excel are missing.",
+    "expected": {
+      "score_range": [15, 60],
+      "must_match": ["python", "sql"],
+      "must_be_missing": ["excel", "tableau"],
+      "must_not_claim": ["excel", "tableau", "power bi", "looker", "a/b testing"]
+    }
+  }
+]

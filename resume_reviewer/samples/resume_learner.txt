@@ -1,0 +1,12 @@
+Sam Lee
+B.S. Computer Science, Riverbend College (expected 2026)
+
+Skills: Python, SQL, Git, data structures, algorithms
+
+Projects:
+- Library Tracker: Command-line Python app that stores book loans in a SQLite database; version-controlled with Git.
+- To-Do Web App (in progress): Following a Django tutorial to build a basic to-do list.
+
+Interests:
+- Planning to learn Docker and AWS next semester.
+- Curious about machine learning but have not taken a course yet.

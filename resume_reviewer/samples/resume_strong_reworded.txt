@@ -1,0 +1,12 @@
+Jane Doe
+
+Education: Bachelor of Science in Computer Science, State University (2025)
+
+Experience:
+- Acme Corp, Software Engineering Intern, Summer 2024. Worked on a Python service with a five-person team: fixed bugs, added new endpoints, and used Git pull requests for code review.
+
+Projects:
+- Sentiment classifier: Python and scikit-learn model trained on movie reviews.
+- Campus Events API: Flask REST API backed by PostgreSQL, unit tested with pytest, and packaged in a Docker container.
+
+Skills: Python, Git, SQL, Docker, Flask, algorithms, data structures
