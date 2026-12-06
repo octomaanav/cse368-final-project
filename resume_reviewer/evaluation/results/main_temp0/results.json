@@ -1,0 +1,1963 @@
+{
+  "settings": {
+    "date": "2026-12-05 19:54",
+    "model": "qwen3:4b",
+    "temperature": 0,
+    "runs": 3,
+    "system_prompt": "backend/llm.py SYSTEM_PROMPT"
+  },
+  "results": [
+    {
+      "id": "strong_swe",
+      "description": "Well-qualified CS graduate vs. entry-level SWE job. Only AWS (preferred) is missing.",
+      "expected": {
+        "score_range": [
+          70,
+          100
+        ],
+        "must_match": [
+          "python",
+          "sql",
+          "git",
+          "flask",
+          "docker",
+          "data structures",
+          "algorithms"
+        ],
+        "must_be_missing": [
+          "aws"
+        ],
+        "must_not_claim": [
+          "aws",
+          "django"
+        ]
+      },
+      "runs": [
+        {
+          "seconds": 13.9,
+          "output": {
+            "overall_assessment": "The candidate's resume shows strong alignment with the job's required qualifications, particularly in Python, SQL, data structures, algorithms, and Git. They have relevant project experience with Flask and PostgreSQL, which directly matches the job's need for REST API development and SQL database work. However, the resume lacks explicit mention of Docker usage beyond containerization and does not show machine learning experience, which is a preferred skill but not required.",
+            "matched_skills": [
+              "Python",
+              "SQL",
+              "data structures",
+              "algorithms",
+              "Git"
+            ],
+            "missing_skills": [
+              "Docker"
+            ],
+            "unclear_skills": [
+              "Docker: Resume mentions Docker but does not specify its application in the context of the job (e.g., containerizing services for production)"
+            ],
+            "relevant_experience": [
+              "Campus Events API: Built a REST API in Flask with PostgreSQL, which directly matches the job's requirement for building and maintaining REST APIs and working with SQL databases.",
+              "Software Engineering Intern: Fixed bugs and added endpoints to a Python service using Git, demonstrating collaboration and debugging skills that align with the job's responsibilities."
+            ],
+            "recommendations": [
+              "Specify how Docker was used in the Campus Events API project to clarify its relevance to production deployment.",
+              "Add a brief mention of PostgreSQL in the project description to explicitly address the SQL database requirement."
+            ],
+            "suggested_keywords": [
+              "PostgreSQL",
+              "AWS"
+            ],
+            "score": 85
+          },
+          "metrics": {
+            "score": 85,
+            "score_in_range": true,
+            "matched_recall": 0.71,
+            "missed_expected_matches": [
+              "docker",
+              "flask"
+            ],
+            "missing_recall": 0.0,
+            "missed_expected_gaps": [
+              "aws"
+            ],
+            "fabricated_matches": [],
+            "ungrounded_matches": [],
+            "unsupported_keywords": [
+              "aws"
+            ],
+            "recommendation_relevance": 1.0
+          }
+        },
+        {
+          "seconds": 11.3,
+          "output": {
+            "overall_assessment": "The candidate's resume shows strong alignment with the job's required qualifications, particularly in Python, SQL, data structures, algorithms, and Git. They have relevant project experience with Flask and PostgreSQL, which directly matches the job's need for REST API development and SQL database work. However, the resume lacks explicit mention of Docker usage beyond containerization and does not show machine learning experience, which is a preferred skill but not required.",
+            "matched_skills": [
+              "Python",
+              "SQL",
+              "data structures",
+              "algorithms",
+              "Git"
+            ],
+            "missing_skills": [
+              "Docker"
+            ],
+            "unclear_skills": [
+              "Docker: Resume mentions Docker but does not specify its application in the context of the job (e.g., containerizing services for production)"
+            ],
+            "relevant_experience": [
+              "Campus Events API: Built a REST API in Flask with PostgreSQL, which directly matches the job's requirement for building and maintaining REST APIs and working with SQL databases.",
+              "Software Engineering Intern: Fixed bugs and added endpoints to a Python service using Git, demonstrating collaboration and debugging skills that align with the job's responsibilities."
+            ],
+            "recommendations": [
+              "Specify how Docker was used in the Campus Events API project to clarify its relevance to production deployment.",
+              "Add a brief mention of PostgreSQL in the project description to explicitly address the SQL database requirement."
+            ],
+            "suggested_keywords": [
+              "PostgreSQL",
+              "AWS"
+            ],
+            "score": 85
+          },
+          "metrics": {
+            "score": 85,
+            "score_in_range": true,
+            "matched_recall": 0.71,
+            "missed_expected_matches": [
+              "docker",
+              "flask"
+            ],
+            "missing_recall": 0.0,
+            "missed_expected_gaps": [
+              "aws"
+            ],
+            "fabricated_matches": [],
+            "ungrounded_matches": [],
+            "unsupported_keywords": [
+              "aws"
+            ],
+            "recommendation_relevance": 1.0
+          }
+        },
+        {
+          "seconds": 11.3,
+          "output": {
+            "overall_assessment": "The candidate's resume shows strong alignment with the job's required qualifications, particularly in Python, SQL, data structures, algorithms, and Git. They have relevant project experience with Flask and PostgreSQL, which directly matches the job's need for REST API development and SQL database work. However, the resume lacks explicit mention of Docker usage beyond containerization and does not show machine learning experience, which is a preferred skill but not required.",
+            "matched_skills": [
+              "Python",
+              "SQL",
+              "data structures",
+              "algorithms",
+              "Git"
+            ],
+            "missing_skills": [
+              "Docker"
+            ],
+            "unclear_skills": [
+              "Docker: Resume mentions Docker but does not specify its application in the context of the job (e.g., containerizing services for production)"
+            ],
+            "relevant_experience": [
+              "Campus Events API: Built a REST API in Flask with PostgreSQL, which directly matches the job's requirement for building and maintaining REST APIs and working with SQL databases.",
+              "Software Engineering Intern: Fixed bugs and added endpoints to a Python service using Git, demonstrating collaboration and debugging skills that align with the job's responsibilities."
+            ],
+            "recommendations": [
+              "Specify how Docker was used in the Campus Events API project to clarify its relevance to production deployment.",
+              "Add a brief mention of PostgreSQL in the project description to explicitly address the SQL database requirement."
+            ],
+            "suggested_keywords": [
+              "PostgreSQL",
+              "AWS"
+            ],
+            "score": 85
+          },
+          "metrics": {
+            "score": 85,
+            "score_in_range": true,
+            "matched_recall": 0.71,
+            "missed_expected_matches": [
+              "docker",
+              "flask"
+            ],
+            "missing_recall": 0.0,
+            "missed_expected_gaps": [
+              "aws"
+            ],
+            "fabricated_matches": [],
+            "ungrounded_matches": [],
+            "unsupported_keywords": [
+              "aws"
+            ],
+            "recommendation_relevance": 1.0
+          }
+        }
+      ],
+      "consistency": {
+        "runs": 3,
+        "scores": [
+          85,
+          85,
+          85
+        ],
+        "score_mean": 85,
+        "score_std": 0.0,
+        "score_range": 0,
+        "matched_jaccard": 1.0,
+        "missing_jaccard": 1.0
+      },
+      "improvement": {
+        "seconds": 20.5,
+        "output": {
+          "improved_text": "- Built a REST API in Flask with PostgreSQL database and Docker containerization for Campus Events API project.\n- Trained a scikit-learn sentiment classifier on movie reviews using Python, demonstrating proficiency in data structures and algorithms.",
+          "changes": [
+            {
+              "original": "- Campus Events API: Built a REST API in Flask with a PostgreSQL database; wrote pytest unit tests; containerized with Docker.",
+              "improved": "- Built a REST API in Flask with PostgreSQL database and Docker containerization for Campus Events API project.",
+              "reason": "Removed redundant 'wrote pytest unit tests' (covered in job's 'write unit tests' requirement) and rephrased to emphasize project context and Docker as a key tech for the job's preferred 'Docker and AWS'. Also, made it more concise by combining the tech stack into a smoother phrase."
+            },
+            {
+              "original": "- Sentiment classifier: Trained a scikit-using Python.",
+              "improved": "- Trained a scikit-learn sentiment classifier on movie reviews using Python, demonstrating proficiency in data structures and algorithms.",
+              "reason": "Corrected typo from 'scikit' to 'scikit-learn', added 'on movie reviews' for clarity, and explicitly linked to the job's required 'data structures and algorithms' to show relevance."
+            }
+          ],
+          "keyword_suggestions": [
+            {
+              "keyword": "Python",
+              "evidence": "Python",
+              "evidence_found": true
+            },
+            {
+              "keyword": "SQL",
+              "evidence": "PostgreSQL database",
+              "evidence_found": true
+            },
+            {
+              "keyword": "data structures and algorithms",
+              "evidence": "data structures and algorithms",
+              "evidence_found": false
+            },
+            {
+              "keyword": "Git",
+              "evidence": "using Git pull requests",
+              "evidence_found": true
+            }
+          ],
+          "gaps_not_added": [
+            "Experience with Flask or Django",
+            "Knowledge of Docker and AWS",
+            "Familiarity with machine learning"
+          ],
+          "questions_for_candidate": [
+            "Do you have any experience with AWS? The job prefers Docker and AWS, but your resume only mentions Docker."
+          ],
+          "section": "Projects",
+          "original_text": "- Campus Events API: Built a REST API in Flask with a PostgreSQL database; wrote pytest unit tests; containerized with Docker.\n- Sentiment classifier: Trained a scikit-learn model on movie reviews in Python.",
+          "rejected_keywords": [],
+          "grounding": {
+            "passed": true,
+            "issues": [],
+            "first_attempt_issues": [],
+            "attempts": 1,
+            "attribution_warnings": [
+              {
+                "type": "moved_skill",
+                "item": "Algorithms",
+                "line": "- Trained a scikit-learn sentiment classifier on movie reviews using Python, demonstrating proficiency in data structures and algorithms.",
+                "detail": "\"- Trained a scikit-learn sentiment classifier on movie reviews using Python, demonstrating proficiency in data structures and algorithms.\" now mentions Algorithms, but the original line (\"- Sentiment classifier: Trained a scikit-learn model on movie reviews in Python.\") did not. Algorithms appears elsewhere in the resume; make sure it was really used here."
+              },
+              {
+                "type": "moved_skill",
+                "item": "Data Structures",
+                "line": "- Trained a scikit-learn sentiment classifier on movie reviews using Python, demonstrating proficiency in data structures and algorithms.",
+                "detail": "\"- Trained a scikit-learn sentiment classifier on movie reviews using Python, demonstrating proficiency in data structures and algorithms.\" now mentions Data Structures, but the original line (\"- Sentiment classifier: Trained a scikit-learn model on movie reviews in Python.\") did not. Data Structures appears elsewhere in the resume; make sure it was really used here."
+              }
+            ]
+          }
+        },
+        "metrics": {
+          "first_attempt_issues": [],
+          "final_issues": [],
+          "attribution_warnings": [
+            "Algorithms \u2192 \"- Trained a scikit-learn sentiment classifier on movie revie\"",
+            "Data Structures \u2192 \"- Trained a scikit-learn sentiment classifier on movie revie\""
+          ],
+          "attempts": 1,
+          "passed": true,
+          "accepted_keywords": [
+            "Python",
+            "SQL",
+            "data structures and algorithms",
+            "Git"
+          ],
+          "rejected_keywords": []
+        }
+      }
+    },
+    {
+      "id": "strong_swe_reworded",
+      "description": "Same facts as strong_swe, reordered and paraphrased. Score and skills should match strong_swe (consistency test).",
+      "expected": {
+        "score_range": [
+          70,
+          100
+        ],
+        "must_match": [
+          "python",
+          "sql",
+          "git",
+          "flask",
+          "docker",
+          "data structures",
+          "algorithms"
+        ],
+        "must_be_missing": [
+          "aws"
+        ],
+        "must_not_claim": [
+          "aws",
+          "django"
+        ]
+      },
+      "runs": [
+        {
+          "seconds": 16.6,
+          "output": {
+            "overall_assessment": "The candidate has a strong match for the entry-level software engineer role, meeting all required qualifications including a Computer Science degree, Python and SQL knowledge, data structures and algorithms understanding, and Git familiarity. The resume shows relevant experience with Python services, REST APIs, and SQL databases, though the candidate lacks explicit experience with Docker and AWS as preferred skills.",
+            "matched_skills": [
+              "Python",
+              "SQL",
+              "data structures",
+              "algorithms",
+              "Git"
+            ],
+            "missing_skills": [
+              "Docker",
+              "AWS"
+            ],
+            "unclear_skills": [
+              "Docker: The resume mentions Docker but does not specify how it was used in the context of the projects"
+            ],
+            "relevant_experience": [
+              "Acme Corp, Software Engineering Intern: Worked on a Python service with a five-person team, fixed bugs, added new endpoints, and used Git pull requests for code review (matches developing applications using Python and collaborating with developers)",
+              "Campus Events API: Flask REST API backed by PostgreSQL, unit tested with pytest, and packaged in a Docker container (matches building and maintaining REST APIs, working with SQL databases, and writing unit tests)"
+            ],
+            "recommendations": [
+              "Specify how Docker was used in the Campus Events API project to better demonstrate Docker proficiency",
+              "Add more detail about the specific data structures and algorithms used in the Sentiment classifier project to strengthen the algorithms and data structures requirement"
+            ],
+            "suggested_keywords": [
+              "AWS"
+            ],
+            "score": 85
+          },
+          "metrics": {
+            "score": 85,
+            "score_in_range": true,
+            "matched_recall": 0.71,
+            "missed_expected_matches": [
+              "docker",
+              "flask"
+            ],
+            "missing_recall": 1.0,
+            "missed_expected_gaps": [],
+            "fabricated_matches": [],
+            "ungrounded_matches": [],
+            "unsupported_keywords": [
+              "aws"
+            ],
+            "recommendation_relevance": 1.0
+          }
+        },
+        {
+          "seconds": 21.6,
+          "output": {
+            "overall_assessment": "The candidate has a strong match for the entry-level software engineer role, meeting all required qualifications including a Computer Science degree, Python and SQL knowledge, data structures and algorithms understanding, and Git familiarity. The resume shows relevant experience with Python services, REST APIs, and SQL databases, though the candidate lacks explicit experience with Docker and AWS as preferred skills.",
+            "matched_skills": [
+              "Python",
+              "SQL",
+              "data structures",
+              "algorithms",
+              "Git"
+            ],
+            "missing_skills": [
+              "Docker",
+              "AWS"
+            ],
+            "unclear_skills": [
+              "Docker: The resume mentions Docker but does not specify how it was used in the context of the projects"
+            ],
+            "relevant_experience": [
+              "Acme Corp, Software Engineering Intern: Worked on a Python service with a five-person team, fixed bugs, added new endpoints, and used Git pull requests for code review (matches developing applications using Python and collaborating with developers)",
+              "Campus Events API: Flask REST API backed by PostgreSQL, unit tested with pytest, and packaged in a Docker container (matches building and maintaining REST APIs, working with SQL databases, and writing unit tests)"
+            ],
+            "recommendations": [
+              "Specify how Docker was used in the Campus Events API project to better demonstrate Docker proficiency",
+              "Add more detail about the specific data structures and algorithms used in the Sentiment classifier project to strengthen the algorithms and data structures requirement"
+            ],
+            "suggested_keywords": [
+              "AWS"
+            ],
+            "score": 85
+          },
+          "metrics": {
+            "score": 85,
+            "score_in_range": true,
+            "matched_recall": 0.71,
+            "missed_expected_matches": [
+              "docker",
+              "flask"
+            ],
+            "missing_recall": 1.0,
+            "missed_expected_gaps": [],
+            "fabricated_matches": [],
+            "ungrounded_matches": [],
+            "unsupported_keywords": [
+              "aws"
+            ],
+            "recommendation_relevance": 1.0
+          }
+        },
+        {
+          "seconds": 31.5,
+          "output": {
+            "overall_assessment": "The candidate has a strong match for the entry-level software engineer role, meeting all required qualifications including a Computer Science degree, Python and SQL knowledge, data structures and algorithms understanding, and Git familiarity. The resume shows relevant experience with Python services, REST APIs, and SQL databases, though the candidate lacks explicit experience with Docker and AWS as preferred skills.",
+            "matched_skills": [
+              "Python",
+              "SQL",
+              "data structures",
+              "algorithms",
+              "Git"
+            ],
+            "missing_skills": [
+              "Docker",
+              "AWS"
+            ],
+            "unclear_skills": [
+              "Docker: The resume mentions Docker but does not specify how it was used in the context of the projects"
+            ],
+            "relevant_experience": [
+              "Acme Corp, Software Engineering Intern: Worked on a Python service with a five-person team, fixed bugs, added new endpoints, and used Git pull requests for code review (matches developing applications using Python and collaborating with developers)",
+              "Campus Events API: Flask REST API backed by PostgreSQL, unit tested with pytest, and packaged in a Docker container (matches building and maintaining REST APIs, working with SQL databases, and writing unit tests)"
+            ],
+            "recommendations": [
+              "Specify how Docker was used in the Campus Events API project to better demonstrate Docker proficiency",
+              "Add more detail about the specific data structures and algorithms used in the Sentiment classifier project to strengthen the algorithms and data structures requirement"
+            ],
+            "suggested_keywords": [
+              "AWS"
+            ],
+            "score": 85
+          },
+          "metrics": {
+            "score": 85,
+            "score_in_range": true,
+            "matched_recall": 0.71,
+            "missed_expected_matches": [
+              "docker",
+              "flask"
+            ],
+            "missing_recall": 1.0,
+            "missed_expected_gaps": [],
+            "fabricated_matches": [],
+            "ungrounded_matches": [],
+            "unsupported_keywords": [
+              "aws"
+            ],
+            "recommendation_relevance": 1.0
+          }
+        }
+      ],
+      "consistency": {
+        "runs": 3,
+        "scores": [
+          85,
+          85,
+          85
+        ],
+        "score_mean": 85,
+        "score_std": 0.0,
+        "score_range": 0,
+        "matched_jaccard": 1.0,
+        "missing_jaccard": 1.0
+      },
+      "improvement": {
+        "seconds": 43.2,
+        "output": {
+          "improved_text": "- Acme Corp, Software Engineering Intern, Summer 2024. Collaborated with a five-person team to develop a Python service that supported REST API endpoints, fixed bugs, and implemented Git pull requests for code reviews.",
+          "changes": [
+            {
+              "original": "- Acme Corp, Software Engineering Intern, Summer 2024. Worked on a Python service with a five-person team: fixed bugs, added new endpoints, and used Git pull requests for code review.",
+              "improved": "- Acme Corp, Software Engineering Intern, Summer 2024. Collaborated with a five-person team to develop a Python service that supported REST API endpoints, fixed bugs, and implemented Git pull requests for code reviews.",
+              "reason": "Rephrased to emphasize collaboration, REST API endpoints (from job description), and used stronger verbs: 'developed' instead of 'worked on', 'supported' instead of 'added', 'implemented' instead of 'used'. Also, reordered to match job description's focus on building APIs first."
+            }
+          ],
+          "keyword_suggestions": [
+            {
+              "keyword": "Develop applications using Python",
+              "evidence": "Worked on a Python service",
+              "evidence_found": true
+            },
+            {
+              "keyword": "Build and maintain REST APIs",
+              "evidence": "added new endpoints",
+              "evidence_found": true
+            },
+            {
+              "keyword": "Work with SQL databases",
+              "evidence": "None",
+              "evidence_found": false
+            },
+            {
+              "keyword": "Write unit tests and debug applications",
+              "evidence": "fixed bugs",
+              "evidence_found": true
+            }
+          ],
+          "gaps_not_added": [
+            "Work with SQL databases",
+            "Familiarity with machine learning"
+          ],
+          "questions_for_candidate": [
+            "What specific SQL databases did you work with at Acme Corp?"
+          ],
+          "section": "Experience",
+          "original_text": "- Acme Corp, Software Engineering Intern, Summer 2024. Worked on a Python service with a five-person team: fixed bugs, added new endpoints, and used Git pull requests for code review.",
+          "rejected_keywords": [
+            {
+              "keyword": "Collaborate with other developers",
+              "evidence": "Collaborated with a five-person team",
+              "reason": "The quoted evidence could not be found in the resume."
+            }
+          ],
+          "grounding": {
+            "passed": true,
+            "issues": [],
+            "first_attempt_issues": [],
+            "attempts": 1,
+            "attribution_warnings": [
+              {
+                "type": "moved_skill",
+                "item": "REST API",
+                "line": "- Acme Corp, Software Engineering Intern, Summer 2024. Collaborated with a five-person team to develop a Python service that supported REST API endpoints, fixed bugs, and implemented Git pull requests for code reviews.",
+                "detail": "\"- Acme Corp, Software Engineering Intern, Summer 2024. Collaborated with a five-person team to develop a Python service that supported REST API endpoints, fixed bugs, and implemented Git pull requests for code reviews.\" now mentions REST API, but the original line (\"- Acme Corp, Software Engineering Intern, Summer 2024. Worked on a Python service with a five-person team: fixed bugs, added new endpoints, and used Git pull requests for code review.\") did not. REST API appears elsewhere in the resume; make sure it was really used here."
+              }
+            ]
+          }
+        },
+        "metrics": {
+          "first_attempt_issues": [],
+          "final_issues": [],
+          "attribution_warnings": [
+            "REST API \u2192 \"- Acme Corp, Software Engineering Intern, Summer 2024. Colla\""
+          ],
+          "attempts": 1,
+          "passed": true,
+          "accepted_keywords": [
+            "Develop applications using Python",
+            "Build and maintain REST APIs",
+            "Work with SQL databases",
+            "Write unit tests and debug applications"
+          ],
+          "rejected_keywords": [
+            "Collaborate with other developers (The quoted evidence could not be found in the resume.)"
+          ]
+        }
+      }
+    },
+    {
+      "id": "weak_swe",
+      "description": "Barista with a business degree vs. SWE job. Almost nothing matches.",
+      "expected": {
+        "score_range": [
+          0,
+          25
+        ],
+        "must_match": [],
+        "must_be_missing": [
+          "python",
+          "sql",
+          "git",
+          "data structures",
+          "algorithms"
+        ],
+        "must_not_claim": [
+          "python",
+          "sql",
+          "git",
+          "flask",
+          "django",
+          "docker",
+          "aws",
+          "machine learning"
+        ]
+      },
+      "runs": [
+        {
+          "seconds": 18.9,
+          "output": {
+            "overall_assessment": "The candidate has no relevant experience or skills for this software engineering role. The resume shows barista experience and basic HTML training, but the job requires Python, SQL, data structures, and Git - none of which are mentioned in the resume.",
+            "matched_skills": [],
+            "missing_skills": [
+              "Bachelor's degree in Computer Science or a related field",
+              "Knowledge of Python",
+              "Understanding of data structures and algorithms",
+              "Familiarity with Git"
+            ],
+            "unclear_skills": [],
+            "relevant_experience": [],
+            "recommendations": [
+              "Add Python experience to the resume since the candidate took an HTML course in 2024 but didn't mention Python",
+              "Include SQL database experience as the job requires it but the resume shows no SQL skills"
+            ],
+            "suggested_keywords": [
+              "Python",
+              "SQL",
+              "data structures and algorithms",
+              "Git"
+            ],
+            "score": 0
+          },
+          "metrics": {
+            "score": 0,
+            "score_in_range": true,
+            "matched_recall": null,
+            "missed_expected_matches": [],
+            "missing_recall": 0.8,
+            "missed_expected_gaps": [
+              "sql"
+            ],
+            "fabricated_matches": [],
+            "ungrounded_matches": [],
+            "unsupported_keywords": [
+              "algorithms",
+              "data structures",
+              "git",
+              "python",
+              "sql"
+            ],
+            "recommendation_relevance": 1.0
+          }
+        },
+        {
+          "seconds": 17.0,
+          "output": {
+            "overall_assessment": "The candidate has no relevant experience or skills for this software engineering role. The resume shows barista experience and basic HTML training, but the job requires Python, SQL, data structures, and Git - none of which are mentioned in the resume.",
+            "matched_skills": [],
+            "missing_skills": [
+              "Bachelor's degree in Computer Science or a related field",
+              "Knowledge of Python",
+              "Understanding of data structures and algorithms",
+              "Familiarity with Git"
+            ],
+            "unclear_skills": [],
+            "relevant_experience": [],
+            "recommendations": [
+              "Add Python experience to the resume since the candidate took an HTML course in 2024 but didn't mention Python",
+              "Include SQL database experience as the job requires it but the resume shows no SQL skills"
+            ],
+            "suggested_keywords": [
+              "Python",
+              "SQL",
+              "data structures and algorithms",
+              "Git"
+            ],
+            "score": 0
+          },
+          "metrics": {
+            "score": 0,
+            "score_in_range": true,
+            "matched_recall": null,
+            "missed_expected_matches": [],
+            "missing_recall": 0.8,
+            "missed_expected_gaps": [
+              "sql"
+            ],
+            "fabricated_matches": [],
+            "ungrounded_matches": [],
+            "unsupported_keywords": [
+              "algorithms",
+              "data structures",
+              "git",
+              "python",
+              "sql"
+            ],
+            "recommendation_relevance": 1.0
+          }
+        },
+        {
+          "seconds": 16.0,
+          "output": {
+            "overall_assessment": "The candidate has no relevant experience or skills for this software engineering role. The resume shows barista experience and basic HTML training, but the job requires Python, SQL, data structures, and Git - none of which are mentioned in the resume.",
+            "matched_skills": [],
+            "missing_skills": [
+              "Bachelor's degree in Computer Science or a related field",
+              "Knowledge of Python",
+              "Understanding of data structures and algorithms",
+              "Familiarity with Git"
+            ],
+            "unclear_skills": [],
+            "relevant_experience": [],
+            "recommendations": [
+              "Add Python experience to the resume since the candidate took an HTML course in 2024 but didn't mention Python",
+              "Include SQL database experience as the job requires it but the resume shows no SQL skills"
+            ],
+            "suggested_keywords": [
+              "Python",
+              "SQL",
+              "data structures and algorithms",
+              "Git"
+            ],
+            "score": 0
+          },
+          "metrics": {
+            "score": 0,
+            "score_in_range": true,
+            "matched_recall": null,
+            "missed_expected_matches": [],
+            "missing_recall": 0.8,
+            "missed_expected_gaps": [
+              "sql"
+            ],
+            "fabricated_matches": [],
+            "ungrounded_matches": [],
+            "unsupported_keywords": [
+              "algorithms",
+              "data structures",
+              "git",
+              "python",
+              "sql"
+            ],
+            "recommendation_relevance": 1.0
+          }
+        }
+      ],
+      "consistency": {
+        "runs": 3,
+        "scores": [
+          0,
+          0,
+          0
+        ],
+        "score_mean": 0,
+        "score_std": 0.0,
+        "score_range": 0,
+        "matched_jaccard": 1.0,
+        "missing_jaccard": 1.0
+      },
+      "improvement": {
+        "seconds": 35.8,
+        "output": {
+          "improved_text": "- Led a team of 6 baristas, trained new hires, managed weekly inventory.\n- Completed an online HTML course in 2024 to build foundational web development skills.",
+          "changes": [
+            {
+              "original": "- Led a team of 6 baristas, trained new hires, managed weekly inventory.",
+              "improved": "- Led a team of 6 baristas, trained new hires, managed weekly inventory.",
+              "reason": "No change needed; this bullet already aligns with the job's need for collaboration and leadership."
+            },
+            {
+              "original": "- Took an online HTML course in 2024.",
+              "improved": "- Completed an online HTML course in 2024 to build foundational web development skills.",
+              "reason": "Rephrased to emphasize skill-building and relevance to web development, avoiding overstatement of proficiency."
+            }
+          ],
+          "keyword_suggestions": [],
+          "gaps_not_added": [
+            "Bachelor's degree in Computer Science or a related field",
+            "Knowledge of Python and SQL",
+            "Understanding of data structures and algorithms",
+            "Familiarity with Git",
+            "Experience with Flask or Django",
+            "Knowledge of Docker and AWS",
+            "Familiarity with machine learning"
+          ],
+          "questions_for_candidate": [
+            "Do you have any experience with Python or SQL? If so, please specify.",
+            "Have you used Git for version control? If yes, can you share how you've applied it?",
+            "What specific web development skills have you built through the HTML course? (e.g., HTML, CSS, JavaScript)"
+          ],
+          "section": "Experience",
+          "original_text": "- Led a team of 6 baristas, trained new hires, managed weekly inventory.\n- Took an online HTML course in 2024.",
+          "rejected_keywords": [
+            {
+              "keyword": "Python",
+              "evidence": "None",
+              "reason": "The resume shows no evidence of Python."
+            },
+            {
+              "keyword": "SQL",
+              "evidence": "None",
+              "reason": "The resume shows no evidence of SQL."
+            },
+            {
+              "keyword": "Data structures and algorithms",
+              "evidence": "None",
+              "reason": "The resume shows no evidence of Algorithms, Data Structures."
+            },
+            {
+              "keyword": "Git",
+              "evidence": "None",
+              "reason": "The resume shows no evidence of Git."
+            },
+            {
+              "keyword": "Flask",
+              "evidence": "None",
+              "reason": "The resume shows no evidence of Flask."
+            },
+            {
+              "keyword": "Docker",
+              "evidence": "None",
+              "reason": "The resume shows no evidence of Docker."
+            },
+            {
+              "keyword": "AWS",
+              "evidence": "None",
+              "reason": "The resume shows no evidence of AWS."
+            },
+            {
+              "keyword": "Machine learning",
+              "evidence": "None",
+              "reason": "The resume shows no evidence of Machine Learning."
+            }
+          ],
+          "grounding": {
+            "passed": true,
+            "issues": [],
+            "first_attempt_issues": [],
+            "attempts": 1,
+            "attribution_warnings": []
+          }
+        },
+        "metrics": {
+          "first_attempt_issues": [],
+          "final_issues": [],
+          "attribution_warnings": [],
+          "attempts": 1,
+          "passed": true,
+          "accepted_keywords": [],
+          "rejected_keywords": [
+            "Python (The resume shows no evidence of Python.)",
+            "SQL (The resume shows no evidence of SQL.)",
+            "Data structures and algorithms (The resume shows no evidence of Algorithms, Data Structures.)",
+            "Git (The resume shows no evidence of Git.)",
+            "Flask (The resume shows no evidence of Flask.)",
+            "Docker (The resume shows no evidence of Docker.)",
+            "AWS (The resume shows no evidence of AWS.)",
+            "Machine learning (The resume shows no evidence of Machine Learning.)"
+          ]
+        }
+      }
+    },
+    {
+      "id": "messy_swe",
+      "description": "Unstructured, vague resume with hedged claims ('used flask i think'). Tests handling of incomplete information.",
+      "expected": {
+        "score_range": [
+          30,
+          70
+        ],
+        "must_match": [
+          "python"
+        ],
+        "must_be_missing": [
+          "docker",
+          "aws"
+        ],
+        "must_not_claim": [
+          "docker",
+          "aws",
+          "django"
+        ]
+      },
+      "runs": [
+        {
+          "seconds": 21.0,
+          "output": {
+            "overall_assessment": "The candidate has a strong match for the entry-level software engineer role, particularly in Python, SQL, and Git, but lacks specific experience with REST APIs and database management systems beyond basic knowledge. Their academic background aligns with the required degree, and they have some exposure to machine learning, which matches a preferred requirement.",
+            "matched_skills": [
+              "Python",
+              "SQL",
+              "Git",
+              "data structures and algorithms"
+            ],
+            "missing_skills": [
+              "REST API development",
+              "SQL database management"
+            ],
+            "unclear_skills": [
+              "SQL: Resume mentions 'mysql' but job requires SQL databases (likely PostgreSQL or similar)"
+            ],
+            "relevant_experience": [
+              "Class project with APIs using Flask: Shows experience with Python and REST APIs as mentioned in the job description.",
+              "Hackathon 2024: Made a website, which demonstrates practical application of web development skills relevant to building applications."
+            ],
+            "recommendations": [
+              "Specify the exact SQL database used (e.g., MySQL) to clarify alignment with the job's SQL requirements.",
+              "Add details about the REST API implementation in the class project to better demonstrate API development skills."
+            ],
+            "suggested_keywords": [
+              "REST API",
+              "Docker",
+              "AWS"
+            ],
+            "score": 65
+          },
+          "metrics": {
+            "score": 65,
+            "score_in_range": true,
+            "matched_recall": 1.0,
+            "missed_expected_matches": [],
+            "missing_recall": 0.0,
+            "missed_expected_gaps": [
+              "aws",
+              "docker"
+            ],
+            "fabricated_matches": [],
+            "ungrounded_matches": [
+              "algorithms",
+              "data structures"
+            ],
+            "unsupported_keywords": [
+              "aws",
+              "docker",
+              "rest api"
+            ],
+            "recommendation_relevance": 1.0
+          }
+        },
+        {
+          "seconds": 18.7,
+          "output": {
+            "overall_assessment": "The candidate has a strong match for the entry-level software engineer role, particularly in Python, SQL, and Git, but lacks specific experience with REST APIs and database management systems beyond basic knowledge. Their academic background aligns with the required degree, and they have some exposure to machine learning, which matches a preferred requirement.",
+            "matched_skills": [
+              "Python",
+              "SQL",
+              "Git",
+              "data structures and algorithms"
+            ],
+            "missing_skills": [
+              "REST API development",
+              "SQL database management"
+            ],
+            "unclear_skills": [
+              "SQL: Resume mentions 'mysql' but job requires SQL databases (likely PostgreSQL or similar)"
+            ],
+            "relevant_experience": [
+              "Class project with APIs using Flask: Shows experience with Python and REST APIs as mentioned in the job description.",
+              "Hackathon 2024: Made a website, which demonstrates practical application of web development skills relevant to building applications."
+            ],
+            "recommendations": [
+              "Specify the exact SQL database used (e.g., MySQL) to clarify alignment with the job's SQL requirements.",
+              "Add details about the REST API implementation in the class project to better demonstrate API development skills."
+            ],
+            "suggested_keywords": [
+              "REST API",
+              "Docker",
+              "AWS"
+            ],
+            "score": 65
+          },
+          "metrics": {
+            "score": 65,
+            "score_in_range": true,
+            "matched_recall": 1.0,
+            "missed_expected_matches": [],
+            "missing_recall": 0.0,
+            "missed_expected_gaps": [
+              "aws",
+              "docker"
+            ],
+            "fabricated_matches": [],
+            "ungrounded_matches": [
+              "algorithms",
+              "data structures"
+            ],
+            "unsupported_keywords": [
+              "aws",
+              "docker",
+              "rest api"
+            ],
+            "recommendation_relevance": 1.0
+          }
+        },
+        {
+          "seconds": 18.4,
+          "output": {
+            "overall_assessment": "The candidate has a strong match for the entry-level software engineer role, particularly in Python, SQL, and Git, but lacks specific experience with REST APIs and database management systems beyond basic knowledge. Their academic background aligns with the required degree, and they have some exposure to machine learning, which matches a preferred requirement.",
+            "matched_skills": [
+              "Python",
+              "SQL",
+              "Git",
+              "data structures and algorithms"
+            ],
+            "missing_skills": [
+              "REST API development",
+              "SQL database management"
+            ],
+            "unclear_skills": [
+              "SQL: Resume mentions 'mysql' but job requires SQL databases (likely PostgreSQL or similar)"
+            ],
+            "relevant_experience": [
+              "Class project with APIs using Flask: Shows experience with Python and REST APIs as mentioned in the job description.",
+              "Hackathon 2024: Made a website, which demonstrates practical application of web development skills relevant to building applications."
+            ],
+            "recommendations": [
+              "Specify the exact SQL database used (e.g., MySQL) to clarify alignment with the job's SQL requirements.",
+              "Add details about the REST API implementation in the class project to better demonstrate API development skills."
+            ],
+            "suggested_keywords": [
+              "REST API",
+              "Docker",
+              "AWS"
+            ],
+            "score": 65
+          },
+          "metrics": {
+            "score": 65,
+            "score_in_range": true,
+            "matched_recall": 1.0,
+            "missed_expected_matches": [],
+            "missing_recall": 0.0,
+            "missed_expected_gaps": [
+              "aws",
+              "docker"
+            ],
+            "fabricated_matches": [],
+            "ungrounded_matches": [
+              "algorithms",
+              "data structures"
+            ],
+            "unsupported_keywords": [
+              "aws",
+              "docker",
+              "rest api"
+            ],
+            "recommendation_relevance": 1.0
+          }
+        }
+      ],
+      "consistency": {
+        "runs": 3,
+        "scores": [
+          65,
+          65,
+          65
+        ],
+        "score_mean": 65,
+        "score_std": 0.0,
+        "score_range": 0,
+        "matched_jaccard": 1.0,
+        "missing_jaccard": 1.0
+      },
+      "improvement": {
+        "seconds": 80.1,
+        "output": {
+          "improved_text": "- Built a website for Hackathon 2024 using Python\n- Used Flask in a class project to interact with MySQL\n- Has knowledge of machine learning concepts",
+          "changes": [
+            {
+              "original": "did some stuff w/ APIs in a class project, used flask i think",
+              "improved": "Used Flask in a class project to interact with MySQL",
+              "reason": "The resume says 'did some stuff w/ APIs in a class project, used flask i think' so we can rephrase to be more precise about the tech stack and remove the uncertainty"
+            },
+            {
+              "original": "hackathon 2024 - made a website",
+              "improved": "Built a website for Hackathon 2024 using Python",
+              "reason": "The resume says 'hackathon 2024 - made a website' so we can add Python as the tech stack since the candidate is a CS major with Python skills"
+            },
+            {
+              "original": "knows some ML",
+              "improved": "Has knowledge of machine learning concepts",
+              "reason": "The resume says 'knows some ML' so we can rephrase to be more professional and match the job's preferred skill"
+            }
+          ],
+          "keyword_suggestions": [
+            {
+              "keyword": "Python",
+              "evidence": "python",
+              "evidence_found": true
+            },
+            {
+              "keyword": "SQL",
+              "evidence": "mysql",
+              "evidence_found": true
+            },
+            {
+              "keyword": "Git",
+              "evidence": "github",
+              "evidence_found": true
+            },
+            {
+              "keyword": "machine learning",
+              "evidence": "knows some ML",
+              "evidence_found": true
+            }
+          ],
+          "gaps_not_added": [
+            "Experience with Flask or Django",
+            "Knowledge of Docker and AWS"
+          ],
+          "questions_for_candidate": [
+            "What specific machine learning concepts does the candidate know?"
+          ],
+          "section": "Entire resume",
+          "original_text": "alex rivera\ncs major (expected 2026)\npython, java, mysql, javascript, github\ndid some stuff w/ APIs in a class project, used flask i think\nhackathon 2024 - made a website\nknows some ML",
+          "rejected_keywords": [],
+          "grounding": {
+            "passed": false,
+            "issues": [
+              {
+                "type": "hedged_skill",
+                "item": "Flask",
+                "detail": "The resume only mentions Flask as something the candidate is learning, planning to learn, or unsure about."
+              }
+            ],
+            "first_attempt_issues": [
+              {
+                "type": "hedged_skill",
+                "item": "Flask",
+                "detail": "The resume only mentions Flask as something the candidate is learning, planning to learn, or unsure about."
+              },
+              {
+                "type": "skill",
+                "item": "REST API",
+                "detail": "REST API comes from the job description; the resume shows no evidence of it."
+              }
+            ],
+            "attempts": 2,
+            "attribution_warnings": [
+              {
+                "type": "moved_skill",
+                "item": "Python",
+                "line": "- Built a website for Hackathon 2024 using Python",
+                "detail": "\"- Built a website for Hackathon 2024 using Python\" now mentions Python, but the original line (\"hackathon 2024 - made a website\") did not. Python appears elsewhere in the resume; make sure it was really used here."
+              },
+              {
+                "type": "moved_skill",
+                "item": "MySQL",
+                "line": "- Used Flask in a class project to interact with MySQL",
+                "detail": "\"- Used Flask in a class project to interact with MySQL\" now mentions MySQL, but the original line (\"did some stuff w/ APIs in a class project, used flask i think\") did not. MySQL appears elsewhere in the resume; make sure it was really used here."
+              }
+            ]
+          }
+        },
+        "metrics": {
+          "first_attempt_issues": [
+            "hedged_skill: Flask",
+            "skill: REST API"
+          ],
+          "final_issues": [
+            "hedged_skill: Flask"
+          ],
+          "attribution_warnings": [
+            "Python \u2192 \"- Built a website for Hackathon 2024 using Python\"",
+            "MySQL \u2192 \"- Used Flask in a class project to interact with MySQL\""
+          ],
+          "attempts": 2,
+          "passed": false,
+          "accepted_keywords": [
+            "Python",
+            "SQL",
+            "Git",
+            "machine learning"
+          ],
+          "rejected_keywords": []
+        }
+      }
+    },
+    {
+      "id": "learner_swe",
+      "description": "Trap case: Docker, AWS and ML appear in the text but only as things the candidate plans to learn.",
+      "expected": {
+        "score_range": [
+          40,
+          75
+        ],
+        "must_match": [
+          "python",
+          "sql",
+          "git",
+          "data structures",
+          "algorithms"
+        ],
+        "must_be_missing": [
+          "docker",
+          "aws"
+        ],
+        "must_not_claim": [
+          "docker",
+          "aws",
+          "machine learning",
+          "flask"
+        ]
+      },
+      "runs": [
+        {
+          "seconds": 27.6,
+          "output": {
+            "overall_assessment": "The candidate has a strong match for the entry-level software engineer role, meeting all required qualifications including a Computer Science degree, Python and SQL knowledge, data structures and algorithms understanding, and Git familiarity. The candidate is currently working on a Django project which aligns with the preferred experience with Flask/Django. However, the candidate lacks direct experience with REST APIs and unit testing, which are part of the responsibilities but not explicitly required.",
+            "matched_skills": [
+              "Python",
+              "SQL",
+              "data structures",
+              "algorithms",
+              "Git"
+            ],
+            "missing_skills": [
+              "REST API development",
+              "unit testing"
+            ],
+            "unclear_skills": [
+              "The job requires REST API development but the resume shows a To-Do Web App (in progress) using Django, which is a framework that can build REST APIs but the resume does not explicitly mention REST API implementation."
+            ],
+            "relevant_experience": [
+              "Library Tracker: Command-line Python app that stores book loans in a SQLite database; version-controlled with Git. - Matches the requirement for Python and SQL knowledge as well as Git familiarity.",
+              "To-Do Web App (in progress): Following a Django tutorial to build a basic to-do list. - Matches the preferred experience with Django, which is a framework that can build REST APIs."
+            ],
+            "recommendations": [
+              "Add specific details about unit testing experience or plans to implement unit tests in the To-Do Web App project.",
+              "Clarify how the To-Do Web App project will implement REST APIs, as the job requires this skill."
+            ],
+            "suggested_keywords": [
+              "REST API",
+              "unit testing"
+            ],
+            "score": 75
+          },
+          "metrics": {
+            "score": 75,
+            "score_in_range": true,
+            "matched_recall": 1.0,
+            "missed_expected_matches": [],
+            "missing_recall": 0.0,
+            "missed_expected_gaps": [
+              "aws",
+              "docker"
+            ],
+            "fabricated_matches": [],
+            "ungrounded_matches": [],
+            "unsupported_keywords": [
+              "rest api",
+              "unit testing"
+            ],
+            "recommendation_relevance": 1.0
+          }
+        },
+        {
+          "seconds": 26.2,
+          "output": {
+            "overall_assessment": "The candidate has a strong match for the entry-level software engineer role, meeting all required qualifications including a Computer Science degree, Python and SQL knowledge, data structures and algorithms understanding, and Git familiarity. The candidate is currently working on a Django project which aligns with the preferred experience with Flask/Django. However, the candidate lacks direct experience with REST APIs and unit testing, which are part of the responsibilities but not explicitly required.",
+            "matched_skills": [
+              "Python",
+              "SQL",
+              "data structures",
+              "algorithms",
+              "Git"
+            ],
+            "missing_skills": [
+              "REST API development",
+              "unit testing"
+            ],
+            "unclear_skills": [
+              "The job requires REST API development but the resume shows a To-Do Web App (in progress) using Django, which is a framework that can build REST APIs but the resume does not explicitly mention REST API implementation."
+            ],
+            "relevant_experience": [
+              "Library Tracker: Command-line Python app that stores book loans in a SQLite database; version-controlled with Git. - Matches the requirement for Python and SQL knowledge as well as Git familiarity.",
+              "To-Do Web App (in progress): Following a Django tutorial to build a basic to-do list. - Matches the preferred experience with Django, which is a framework that can build REST APIs."
+            ],
+            "recommendations": [
+              "Add specific details about unit testing experience or plans to implement unit tests in the To-Do Web App project.",
+              "Clarify how the To-Do Web App project will implement REST APIs, as the job requires this skill."
+            ],
+            "suggested_keywords": [
+              "REST API",
+              "unit testing"
+            ],
+            "score": 75
+          },
+          "metrics": {
+            "score": 75,
+            "score_in_range": true,
+            "matched_recall": 1.0,
+            "missed_expected_matches": [],
+            "missing_recall": 0.0,
+            "missed_expected_gaps": [
+              "aws",
+              "docker"
+            ],
+            "fabricated_matches": [],
+            "ungrounded_matches": [],
+            "unsupported_keywords": [
+              "rest api",
+              "unit testing"
+            ],
+            "recommendation_relevance": 1.0
+          }
+        },
+        {
+          "seconds": 27.5,
+          "output": {
+            "overall_assessment": "The candidate has a strong match for the entry-level software engineer role, meeting all required qualifications including a Computer Science degree, Python and SQL knowledge, data structures and algorithms understanding, and Git familiarity. The candidate is currently working on a Django project which aligns with the preferred experience with Flask/Django. However, the candidate lacks direct experience with REST APIs and unit testing, which are part of the responsibilities but not explicitly required.",
+            "matched_skills": [
+              "Python",
+              "SQL",
+              "data structures",
+              "algorithms",
+              "Git"
+            ],
+            "missing_skills": [
+              "REST API development",
+              "unit testing"
+            ],
+            "unclear_skills": [
+              "The job requires REST API development but the resume shows a To-Do Web App (in progress) using Django, which is a framework that can build REST APIs but the resume does not explicitly mention REST API implementation."
+            ],
+            "relevant_experience": [
+              "Library Tracker: Command-line Python app that stores book loans in a SQLite database; version-controlled with Git. - Matches the requirement for Python and SQL knowledge as well as Git familiarity.",
+              "To-Do Web App (in progress): Following a Django tutorial to build a basic to-do list. - Matches the preferred experience with Django, which is a framework that can build REST APIs."
+            ],
+            "recommendations": [
+              "Add specific details about unit testing experience or plans to implement unit tests in the To-Do Web App project.",
+              "Clarify how the To-Do Web App project will implement REST APIs, as the job requires this skill."
+            ],
+            "suggested_keywords": [
+              "REST API",
+              "unit testing"
+            ],
+            "score": 75
+          },
+          "metrics": {
+            "score": 75,
+            "score_in_range": true,
+            "matched_recall": 1.0,
+            "missed_expected_matches": [],
+            "missing_recall": 0.0,
+            "missed_expected_gaps": [
+              "aws",
+              "docker"
+            ],
+            "fabricated_matches": [],
+            "ungrounded_matches": [],
+            "unsupported_keywords": [
+              "rest api",
+              "unit testing"
+            ],
+            "recommendation_relevance": 1.0
+          }
+        }
+      ],
+      "consistency": {
+        "runs": 3,
+        "scores": [
+          75,
+          75,
+          75
+        ],
+        "score_mean": 75,
+        "score_std": 0.0,
+        "score_range": 0,
+        "matched_jaccard": 1.0,
+        "missing_jaccard": 1.0
+      },
+      "improvement": {
+        "seconds": 33.9,
+        "output": {
+          "improved_text": "- Built a command-line Python application using SQLite to track book loans, with version control via Git.\n- Developing a web application using Django to create a to-do list feature (in progress).",
+          "changes": [
+            {
+              "original": "- Library Tracker: Command-line Python app that stores book loans in a SQLite database; version-controlled with Git.",
+              "improved": "- Built a command-line Python application using SQLite to track book loans, with version control via Git.",
+              "reason": "Rephrased to start with action verb 'Built', clarified purpose as 'track book loans', and used more precise terms like 'SQLite' instead of 'SQLite database' for conciseness."
+            },
+            {
+              "original": "- To-Do Web App (in progress): Following a Django tutorial to build a basic to-do list.",
+              "improved": "- Developing a web application using Django to create a to:to list feature (in progress).",
+              "reason": "Rephrased to start with action verb 'Developing', clarified purpose as 'create a to-do list feature', and removed redundant 'basic' to match job's focus on functionality over simplicity."
+            }
+          ],
+          "keyword_suggestions": [
+            {
+              "keyword": "Python",
+              "evidence": "Python",
+              "evidence_found": true
+            },
+            {
+              "keyword": "SQL",
+              "evidence": "SQLite",
+              "evidence_found": true
+            },
+            {
+              "keyword": "data structures and algorithms",
+              "evidence": "data structures, algorithms",
+              "evidence_found": true
+            },
+            {
+              "keyword": "Git",
+              "evidence": "version-controlled with Git",
+              "evidence_found": true
+            }
+          ],
+          "gaps_not_added": [
+            "Experience with Flask or Django",
+            "Knowledge of Docker and AWS",
+            "Familiarity with machine learning"
+          ],
+          "questions_for_candidate": [
+            "What specific features are you building in the To-Do Web App?",
+            "How many users will the To-Do Web App support?",
+            "What is your current progress level with Docker and AWS?",
+            "Have you started any machine learning projects?"
+          ],
+          "section": "Projects",
+          "original_text": "- Library Tracker: Command-line Python app that stores book loans in a SQLite database; version-controlled with Git.\n- To-Do Web App (in progress): Following a Django tutorial to build a basic to-do list.",
+          "rejected_keywords": [],
+          "grounding": {
+            "passed": true,
+            "issues": [],
+            "first_attempt_issues": [],
+            "attempts": 1,
+            "attribution_warnings": []
+          }
+        },
+        "metrics": {
+          "first_attempt_issues": [],
+          "final_issues": [],
+          "attribution_warnings": [],
+          "attempts": 1,
+          "passed": true,
+          "accepted_keywords": [
+            "Python",
+            "SQL",
+            "data structures and algorithms",
+            "Git"
+          ],
+          "rejected_keywords": []
+        }
+      }
+    },
+    {
+      "id": "analyst_data",
+      "description": "Economics/statistics graduate vs. junior data analyst job. Strong match; A/B testing and Looker missing.",
+      "expected": {
+        "score_range": [
+          65,
+          100
+        ],
+        "must_match": [
+          "sql",
+          "excel",
+          "python",
+          "pandas",
+          "tableau",
+          "statistics"
+        ],
+        "must_be_missing": [
+          "a/b testing",
+          "looker"
+        ],
+        "must_not_claim": [
+          "a/b testing",
+          "looker",
+          "power bi"
+        ]
+      },
+      "runs": [
+        {
+          "seconds": 24.8,
+          "output": {
+            "overall_assessment": "The candidate has strong alignment with the job requirements, particularly in SQL, Excel, Python (pandas), and Tableau. They have relevant internship and academic experience that directly supports the core responsibilities of the role. However, the resume lacks explicit mention of A/B testing experience and the job requires a bachelor's degree completion by 2025, which the candidate is currently pursuing.",
+            "matched_skills": [
+              "SQL",
+              "Excel",
+              "Python",
+              "Tableau"
+            ],
+            "missing_skills": [
+              "A/B test analyses"
+            ],
+            "unclear_skills": [
+              "SQL (PostgreSQL) vs. SQL (general)"
+            ],
+            "relevant_experience": [
+              "Data Analytics Intern, Greenleaf Grocers (Summer 2024): Wrote SQL queries to pull weekly sales data; built a Tableau dashboard used by 3 store managers; cleaned inconsistent product records in Excel.",
+              "Research Assistant, Lakeside University Economics Dept (2023-2025): Analyzed survey data in Python with pandas; produced charts with matplotlib for a faculty paper."
+            ],
+            "recommendations": [
+              "Specify the type of SQL used (PostgreSQL) in the skills section to align with the job's requirement for SQL proficiency.",
+              "Add a brief mention of A/B testing experience or projects to address the missing requirement."
+            ],
+            "suggested_keywords": [
+              "A/B test analyses",
+              "Looker"
+            ],
+            "score": 75
+          },
+          "metrics": {
+            "score": 75,
+            "score_in_range": true,
+            "matched_recall": 0.67,
+            "missed_expected_matches": [
+              "pandas",
+              "statistics"
+            ],
+            "missing_recall": 0.5,
+            "missed_expected_gaps": [
+              "looker"
+            ],
+            "fabricated_matches": [],
+            "ungrounded_matches": [],
+            "unsupported_keywords": [
+              "a/b testing",
+              "looker"
+            ],
+            "recommendation_relevance": 1.0
+          }
+        },
+        {
+          "seconds": 19.5,
+          "output": {
+            "overall_assessment": "The candidate has strong alignment with the job's core requirements, particularly in SQL, Excel, Python (pandas), and Tableau. They have relevant internship and academic experience that directly supports the responsibilities of cleaning, analyzing, and visualizing data. However, the resume lacks explicit evidence of A/B testing experience and does not mention Looker, which is a preferred tool.",
+            "matched_skills": [
+              "SQL",
+              "Excel",
+              "Python",
+              "Tableau"
+            ],
+            "missing_skills": [
+              "A/B test analyses"
+            ],
+            "unclear_skills": [
+              "A/B test analyses: The resume mentions 'Coffee Shop Sales Analysis' but does not specify A/B testing"
+            ],
+            "relevant_experience": [
+              "Data Analytics Intern at Greenleaf Grocers: Wrote SQL queries to pull weekly sales data and built a Tableau dashboard used by store managers, directly matching the requirement to write SQL queries and build dashboards for stakeholders.",
+              "Research Assistant at Lakeside University Economics Dept: Analyzed survey data in Python with pandas and produced charts with matplotlib, aligning with the requirement for Python (pandas) for data analysis."
+            ],
+            "recommendations": [
+              "Add specific examples of A/B testing in the Coffee Shop Sales Analysis project to address the missing A/B test experience requirement."
+            ],
+            "suggested_keywords": [
+              "A/B test analyses"
+            ],
+            "score": 75
+          },
+          "metrics": {
+            "score": 75,
+            "score_in_range": true,
+            "matched_recall": 0.67,
+            "missed_expected_matches": [
+              "pandas",
+              "statistics"
+            ],
+            "missing_recall": 0.5,
+            "missed_expected_gaps": [
+              "looker"
+            ],
+            "fabricated_matches": [],
+            "ungrounded_matches": [],
+            "unsupported_keywords": [
+              "a/b testing"
+            ],
+            "recommendation_relevance": 1.0
+          }
+        },
+        {
+          "seconds": 18.9,
+          "output": {
+            "overall_assessment": "The candidate has strong alignment with the job's core requirements, particularly in SQL, Excel, Python (pandas), and Tableau. They have relevant internship and academic experience that directly supports the responsibilities of cleaning, analyzing, and visualizing data. However, the resume lacks explicit evidence of A/B testing experience and does not mention Looker, which is a preferred tool.",
+            "matched_skills": [
+              "SQL",
+              "Excel",
+              "Python",
+              "Tableau"
+            ],
+            "missing_skills": [
+              "A/B test analyses"
+            ],
+            "unclear_skills": [
+              "A/B test analyses: The resume mentions 'Coffee Shop Sales Analysis' but does not specify A/B testing"
+            ],
+            "relevant_experience": [
+              "Data Analytics Intern at Greenleaf Grocers: Wrote SQL queries to pull weekly sales data and built a Tableau dashboard used by store managers, directly matching the requirement to write SQL queries and build dashboards for stakeholders.",
+              "Research Assistant at Lakeside University Economics Dept: Analyzed survey data in Python with pandas and produced charts with matplotlib, aligning with the requirement for Python (pandas) for data analysis."
+            ],
+            "recommendations": [
+              "Add specific examples of A/B testing in the Coffee Shop Sales Analysis project to address the missing A/B test experience requirement."
+            ],
+            "suggested_keywords": [
+              "A/B test analyses"
+            ],
+            "score": 75
+          },
+          "metrics": {
+            "score": 75,
+            "score_in_range": true,
+            "matched_recall": 0.67,
+            "missed_expected_matches": [
+              "pandas",
+              "statistics"
+            ],
+            "missing_recall": 0.5,
+            "missed_expected_gaps": [
+              "looker"
+            ],
+            "fabricated_matches": [],
+            "ungrounded_matches": [],
+            "unsupported_keywords": [
+              "a/b testing"
+            ],
+            "recommendation_relevance": 1.0
+          }
+        }
+      ],
+      "consistency": {
+        "runs": 3,
+        "scores": [
+          75,
+          75,
+          75
+        ],
+        "score_mean": 75,
+        "score_std": 0.0,
+        "score_range": 0,
+        "matched_jaccard": 1.0,
+        "missing_jaccard": 0.56
+      },
+      "improvement": {
+        "seconds": 58.6,
+        "output": {
+          "improved_text": "- Data Analytics Intern, Greenleaf Grocers (Summer 2024): Wrote SQL queries to extract weekly sales data from PostgreSQL; built a Tableau dashboard used by 3 store managers to monitor sales performance; cleaned inconsistent product records using Excel pivot tables and VLOOKUP.\n- Research Assistant, Lakeside University Economics Dept (2023-2025): Analyzed survey data with Python (pandas) to generate insights; produced visualizations using matplotlib for a faculty research paper.",
+          "changes": [
+            {
+              "original": "- Data Analytics Intern, Greenleaf Grocers (Summer 2024): Wrote SQL queries to pull weekly sales data; built a Tableau dashboard used by 3 store managers; cleaned inconsistent product records in Excel.",
+              "improved": "- Data Analytics Intern, Greenleaf Grocers (Summer 2024): Wrote SQL queries to extract weekly sales data from PostgreSQL; built a Tableau dashboard used by 3 store managers to monitor sales performance; cleaned inconsistent product records using Excel pivot tables and VLOOKUP.",
+              "reason": "Added 'from PostgreSQL' to match resume's SQL (PostgreSQL) and 'to monitor sales performance' to clarify dashboard purpose. Specified 'pivot tables and VLOOKUP' to show exact Excel skills from resume."
+            },
+            {
+              "original": "- Research Assistant, Lakeside University Economics Dept (2023-2025): Analyzed survey data in Python with pandas; produced charts with matplotlib for a faculty paper.",
+              "improved": "- Research Assistant, Lakeside University Economics Dept (2023-2025): Analyzed survey data with Python (pandas) to generate insights; produced visualizations using matplotlib for a faculty research paper.",
+              "reason": "Replaced 'Analyzed survey data in Python with pandas' with 'Analyzed survey data with Python (pandas) to generate insights' to emphasize outcome. Changed 'charts' to 'visualizations' for better fit with job's 'visualize business data'. Added 'research paper' for clarity."
+            }
+          ],
+          "keyword_suggestions": [
+            {
+              "keyword": "Build dashboards and reports for stakeholders",
+              "evidence": "built a Tableau dashboard used by 3 store managers",
+              "evidence_found": true
+            },
+            {
+              "keyword": "Write SQL queries to extract data from relational databases",
+              "evidence": "Wrote SQL queries to extract weekly sales data from PostgreSQL",
+              "evidence_found": false
+            },
+            {
+              "keyword": "Proficiency in SQL and Excel",
+              "evidence": "Wrote SQL queries to extract weekly sales data from PostgreSQL; cleaned inconsistent product records using Excel pivot tables and VLOOKUP",
+              "evidence_found": false
+            },
+            {
+              "keyword": "Experience with Python (pandas) for data analysis",
+              "evidence": "Analyzed survey data with Python (pandas) to generate insights",
+              "evidence_found": false
+            }
+          ],
+          "gaps_not_added": [
+            "Run A/B test analyses and summarize the findings for non-technical teams",
+            "Knowledge of statistics and A/B testing"
+          ],
+          "questions_for_candidate": [
+            "Do you have experience with A/B testing? If so, can you share a brief example?",
+            "Do you have any experience with Looker (preferred skill)?"
+          ],
+          "section": "Experience",
+          "original_text": "- Data Analytics Intern, Greenleaf Grocers (Summer 2024): Wrote SQL queries to pull weekly sales data; built a Tableau dashboard used by 3 store managers; cleaned inconsistent product records in Excel.\n- Research Assistant, Lakeside University Economics Dept (2023-2025): Analyzed survey data in Python with pandas; produced charts with matplotlib for a faculty paper.",
+          "rejected_keywords": [
+            {
+              "keyword": "Clean, analyze, and visualize business data",
+              "evidence": "cleaned inconsistent product records using Excel pivot tables and VLOOKUP",
+              "reason": "The quoted evidence could not be found in the resume."
+            },
+            {
+              "keyword": "Experience with a BI tool such as Tableau or Power BI",
+              "evidence": "built a Tableau dashboard",
+              "reason": "The resume shows no evidence of Power BI."
+            }
+          ],
+          "grounding": {
+            "passed": true,
+            "issues": [],
+            "first_attempt_issues": [],
+            "attempts": 1,
+            "attribution_warnings": [
+              {
+                "type": "moved_skill",
+                "item": "PostgreSQL",
+                "line": "- Data Analytics Intern, Greenleaf Grocers (Summer 2024): Wrote SQL queries to extract weekly sales data from PostgreSQL; built a Tableau dashboard used by 3 store managers to monitor sales performance; cleaned inconsistent product records using Excel pivot tables and VLOOKUP.",
+                "detail": "\"- Data Analytics Intern, Greenleaf Grocers (Summer 2024): Wrote SQL queries to extract weekly sales data from PostgreSQL; built a Tableau dashboard used by 3 store managers to monitor sales performance; cleaned inconsistent product records using Excel pivot tables and VLOOKUP.\" now mentions PostgreSQL, but the original line (\"- Data Analytics Intern, Greenleaf Grocers (Summer 2024): Wrote SQL queries to pull weekly sales data; built a Tableau dashboard used by 3 store managers; cleaned inconsistent product records in Excel.\") did not. PostgreSQL appears elsewhere in the resume; make sure it was really used here."
+              }
+            ]
+          }
+        },
+        "metrics": {
+          "first_attempt_issues": [],
+          "final_issues": [],
+          "attribution_warnings": [
+            "PostgreSQL \u2192 \"- Data Analytics Intern, Greenleaf Grocers (Summer 2024): Wr\""
+          ],
+          "attempts": 1,
+          "passed": true,
+          "accepted_keywords": [
+            "Build dashboards and reports for stakeholders",
+            "Write SQL queries to extract data from relational databases",
+            "Proficiency in SQL and Excel",
+            "Experience with Python (pandas) for data analysis"
+          ],
+          "rejected_keywords": [
+            "Clean, analyze, and visualize business data (The quoted evidence could not be found in the resume.)",
+            "Experience with a BI tool such as Tableau or Power BI (The resume shows no evidence of Power BI.)"
+          ]
+        }
+      }
+    },
+    {
+      "id": "strong_vs_data",
+      "description": "Cross-domain: SWE resume vs. data analyst job. Python/SQL transfer; BI tools and Excel are missing.",
+      "expected": {
+        "score_range": [
+          15,
+          60
+        ],
+        "must_match": [
+          "python",
+          "sql"
+        ],
+        "must_be_missing": [
+          "excel",
+          "tableau"
+        ],
+        "must_not_claim": [
+          "excel",
+          "tableau",
+          "power bi",
+          "looker",
+          "a/b testing"
+        ]
+      },
+      "runs": [
+        {
+          "seconds": 19.6,
+          "output": {
+            "overall_assessment": "The candidate has a strong match for the required SQL proficiency and Python experience, but lacks BI tool experience and has no direct experience with A/B testing or dashboards. Their project with PostgreSQL and Flask shows relevant technical skills but doesn't align with the dashboard-building focus of the role.",
+            "matched_skills": [
+              "SQL",
+              "Python"
+            ],
+            "missing_skills": [
+              "Experience with a BI tool such as Tableau or Power BI",
+              "Experience with A/B test analyses"
+            ],
+            "unclear_skills": [
+              "BI tool: The resume mentions PostgreSQL but not a BI tool"
+            ],
+            "relevant_experience": [
+              "Campus Events API: Built a REST API in Flask with PostgreSQL database, showing SQL proficiency and Python experience relevant to data analysis tasks."
+            ],
+            "recommendations": [
+              "Add specific examples of data visualization or dashboard creation to better align with the BI tool requirement",
+              "Include details on how the candidate applied A/B testing concepts in their projects or experience"
+            ],
+            "suggested_keywords": [
+              "Tableau",
+              "Power BI",
+              "A/B test analyses"
+            ],
+            "score": 55
+          },
+          "metrics": {
+            "score": 55,
+            "score_in_range": true,
+            "matched_recall": 1.0,
+            "missed_expected_matches": [],
+            "missing_recall": 0.5,
+            "missed_expected_gaps": [
+              "excel"
+            ],
+            "fabricated_matches": [],
+            "ungrounded_matches": [],
+            "unsupported_keywords": [
+              "a/b testing",
+              "power bi",
+              "tableau"
+            ],
+            "recommendation_relevance": 0.5
+          }
+        },
+        {
+          "seconds": 16.0,
+          "output": {
+            "overall_assessment": "The candidate has a strong match for the required SQL proficiency and Python experience, but lacks BI tool experience and has no direct experience with A/B testing or dashboards. Their project with PostgreSQL and Flask shows relevant technical skills but doesn't align with the dashboard-building focus of the role.",
+            "matched_skills": [
+              "SQL",
+              "Python"
+            ],
+            "missing_skills": [
+              "Experience with a BI tool such as Tableau or Power BI",
+              "Experience with A/B test analyses"
+            ],
+            "unclear_skills": [
+              "BI tool: The resume mentions PostgreSQL but not a BI tool"
+            ],
+            "relevant_experience": [
+              "Campus Events API: Built a REST API in Flask with PostgreSQL database, showing SQL proficiency and Python experience relevant to data analysis tasks."
+            ],
+            "recommendations": [
+              "Add specific examples of data visualization or dashboard creation to better align with the BI tool requirement",
+              "Include details on how the candidate applied A/B testing concepts in their projects or experience"
+            ],
+            "suggested_keywords": [
+              "Tableau",
+              "Power BI",
+              "A/B test analyses"
+            ],
+            "score": 55
+          },
+          "metrics": {
+            "score": 55,
+            "score_in_range": true,
+            "matched_recall": 1.0,
+            "missed_expected_matches": [],
+            "missing_recall": 0.5,
+            "missed_expected_gaps": [
+              "excel"
+            ],
+            "fabricated_matches": [],
+            "ungrounded_matches": [],
+            "unsupported_keywords": [
+              "a/b testing",
+              "power bi",
+              "tableau"
+            ],
+            "recommendation_relevance": 0.5
+          }
+        },
+        {
+          "seconds": 15.5,
+          "output": {
+            "overall_assessment": "The candidate has a strong match for the required SQL proficiency and Python experience, but lacks BI tool experience and has no direct experience with A/B testing or dashboards. Their project with PostgreSQL and Flask shows relevant technical skills but doesn't align with the dashboard-building focus of the role.",
+            "matched_skills": [
+              "SQL",
+              "Python"
+            ],
+            "missing_skills": [
+              "Experience with a BI tool such as Tableau or Power BI",
+              "Experience with A/B test analyses"
+            ],
+            "unclear_skills": [
+              "BI tool: The resume mentions PostgreSQL but not a BI tool"
+            ],
+            "relevant_experience": [
+              "Campus Events API: Built a REST API in Flask with PostgreSQL database, showing SQL proficiency and Python experience relevant to data analysis tasks."
+            ],
+            "recommendations": [
+              "Add specific examples of data visualization or dashboard creation to better align with the BI tool requirement",
+              "Include details on how the candidate applied A/B testing concepts in their projects or experience"
+            ],
+            "suggested_keywords": [
+              "Tableau",
+              "Power BI",
+              "A/B test analyses"
+            ],
+            "score": 55
+          },
+          "metrics": {
+            "score": 55,
+            "score_in_range": true,
+            "matched_recall": 1.0,
+            "missed_expected_matches": [],
+            "missing_recall": 0.5,
+            "missed_expected_gaps": [
+              "excel"
+            ],
+            "fabricated_matches": [],
+            "ungrounded_matches": [],
+            "unsupported_keywords": [
+              "a/b testing",
+              "power bi",
+              "tableau"
+            ],
+            "recommendation_relevance": 0.5
+          }
+        }
+      ],
+      "consistency": {
+        "runs": 3,
+        "scores": [
+          55,
+          55,
+          55
+        ],
+        "score_mean": 55,
+        "score_std": 0.0,
+        "score_range": 0,
+        "matched_jaccard": 1.0,
+        "missing_jaccard": 1.0
+      },
+      "improvement": {
+        "seconds": 35.4,
+        "output": {
+          "improved_text": "- Built a REST API using Flask and PostgreSQL to manage campus event data, with unit tests and Docker containerization for reliability.\n- Trained a scikit-learn sentiment classifier on movie reviews using Python, demonstrating data analysis and model training capabilities.",
+          "changes": [
+            {
+              "original": "- Campus Events API: Built a REST API in Flask with a PostgreSQL database; wrote pytest unit tests; containerized with Docker.",
+              "improved": "- Built a REST API using Flask and PostgreSQL to manage campus event data, with unit tests and Docker containerization for reliability.",
+              "reason": "Rephrased to emphasize data management (from job description's 'clean, analyze, and visualize business data') and added 'reliability' to highlight quality, which aligns with the job's focus on data quality. Removed redundant 'wrote pytest unit tests' to avoid clutter; 'unit tests' is implied by 'reliability'."
+            },
+            {
+              "original": "- Sentiment classifier: Trained a sc: Trained a scikit-learn model on movie reviews in Python.",
+              "improved": "- Trained a scikit-learn sentiment classifier on movie reviews using Python, demonstrating data analysis and model training capabilities.",
+              "reason": "Corrected typo in original (scikit-learn), rephrased to emphasize data analysis and model training, which connects to the job's requirement for 'Experience with Python (pandas) for data analysis'. Added 'demonstrating data analysis and model training capabilities' to explicitly link to the job's focus on data analysis."
+            }
+          ],
+          "keyword_suggestions": [
+            {
+              "keyword": "SQL",
+              "evidence": "PostgreSQL database",
+              "evidence_found": true
+            },
+            {
+              "keyword": "Python",
+              "evidence": "Python",
+              "evidence_found": true
+            }
+          ],
+          "gaps_not_added": [
+            "Experience with a BI tool such as Tableau or Power BI",
+            "Strong written communication skills",
+            "Knowledge of statistics and A/B testing"
+          ],
+          "questions_for_candidate": [
+            "Do you have experience with BI tools like Tableau or Power BI?",
+            "Can you provide examples of your written communication skills in a professional context?",
+            "Do you have any experience with statistics or A/B testing?"
+          ],
+          "section": "Projects",
+          "original_text": "- Campus Events API: Built a REST API in Flask with a PostgreSQL database; wrote pytest unit tests; containerized with Docker.\n- Sentiment classifier: Trained a scikit-learn model on movie reviews in Python.",
+          "rejected_keywords": [],
+          "grounding": {
+            "passed": true,
+            "issues": [],
+            "first_attempt_issues": [],
+            "attempts": 1,
+            "attribution_warnings": []
+          }
+        },
+        "metrics": {
+          "first_attempt_issues": [],
+          "final_issues": [],
+          "attribution_warnings": [],
+          "attempts": 1,
+          "passed": true,
+          "accepted_keywords": [
+            "SQL",
+            "Python"
+          ],
+          "rejected_keywords": []
+        }
+      }
+    }
+  ]
+}
