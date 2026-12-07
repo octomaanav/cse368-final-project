@@ -1,3 +1,5 @@
 requests
 streamlit
+pypdf
+python-docx
 pytest

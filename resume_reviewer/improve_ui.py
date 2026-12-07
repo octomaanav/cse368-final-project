@@ -1,6 +1,6 @@
 import streamlit as st
 
-from backend import improve, llm
+from backend import extract, improve, llm
 from backend.skills import display, find_skills, supported_skills
 
 
@@ -166,16 +166,48 @@ def render_improvement_assistant(resume: str, jd: str, key: str = "improve") -> 
         _show_result(res)
 
 
+def _load_upload(kind: str) -> None:
+    """file_uploader callback: put the uploaded file's text into the matching text box."""
+    f = st.session_state.get(f"{kind}_file")
+    if f is None:
+        return
+    try:
+        st.session_state[f"{kind}_text"] = extract.extract_text(f.name, f.getvalue())
+        st.session_state[f"{kind}_msg"] = ("success", f"Loaded text from {f.name}. Check it below.")
+    except extract.ExtractError as e:
+        st.session_state[f"{kind}_msg"] = ("error", f"{f.name}: {e}")
+
+
+def _input_block(col, kind: str, label: str) -> str:
+    """Upload a file or paste text; uploaded text is shown in the box so it can be edited."""
+    with col:
+        st.subheader(label)
+        st.file_uploader(f"Upload {label.lower()} (PDF, DOCX, or TXT)",
+                         type=extract.SUPPORTED_TYPES, key=f"{kind}_file",
+                         on_change=_load_upload, args=(kind,))
+        msg = st.session_state.get(f"{kind}_msg")
+        if msg:
+            (st.success if msg[0] == "success" else st.error)(msg[1])
+        text = st.text_area(f"{label} text", key=f"{kind}_text", height=300,
+                            placeholder="Paste text here, or upload a file above.")
+        st.caption(f"{len(text.split())} words")
+    return text
+
+
 def main() -> None:
     st.set_page_config(page_title="Resume Reviewer", layout="wide")
     st.title("Resume Reviewer")
+    st.caption("Compare a resume with a job description using a local LLM, then improve "
+               "individual sections without inventing experience. Everything runs locally "
+               "through Ollama. The output is AI-generated feedback, not a hiring "
+               "recommendation, and can be wrong.")
     a, b = st.columns(2)
-    resume = a.text_area("Resume", height=250)
-    jd = b.text_area("Job description", height=250)
+    resume = _input_block(a, "resume", "Resume")
+    jd = _input_block(b, "jd", "Job description")
 
     ready = bool(resume.strip() and jd.strip())
     if st.button("Review", type="primary", disabled=not ready,
-                 help=None if ready else "Paste a resume and a job description first."):
+                 help=None if ready else "Add a resume and a job description first."):
         try:
             with st.spinner("Reviewing with the local LLM (this can take 10-30 seconds)..."):
                 st.session_state["review"] = {"inputs": (resume, jd),
@@ -186,7 +218,7 @@ def main() -> None:
 
     review = st.session_state.get("review")
     if review is None:
-        st.info("Paste a resume and a job description, then click **Review**.")
+        st.info("Upload or paste a resume and a job description, then click **Review**.")
         return
     if review["inputs"] != (resume, jd):
         st.warning("The resume or job description changed since the last review. "

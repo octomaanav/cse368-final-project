@@ -25,7 +25,9 @@ class LLMError(Exception):
 
 def _strip_thinking(text: str) -> str:
     """Remove <think>...</think> blocks in case Qwen3 emits them anyway."""
-    return re.sub(r"<think>.*?</think>", "", text, flags=re.DOTALL).strip()
+    text = re.sub(r"<think>.*?</think>", "", text, flags=re.DOTALL)
+    # Some Ollama versions drop the opening tag, leaving "reasoning...</think>answer".
+    return text.rsplit("</think>", 1)[-1].strip()
 
 
 def list_models() -> list[str]:
