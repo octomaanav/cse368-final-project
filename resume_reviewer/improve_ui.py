@@ -155,7 +155,8 @@ def render_improvement_assistant(resume: str, jd: str, key: str = "improve") -> 
 
     if st.button("Suggest improvements", type="primary", key=f"{key}_go"):
         try:
-            with st.spinner("Rewriting with the local LLM and checking it against your resume..."):
+            with st.spinner("Rewriting with the local LLM and checking it against your resume "
+                            "(usually 20-60 seconds)..."):
                 st.session_state[f"{key}_result"] = improve.improve_section(
                     resume, jd, section_text=section_text, section_name=choice, request=request)
         except llm.LLMError as e:

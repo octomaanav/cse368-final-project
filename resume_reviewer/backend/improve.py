@@ -239,7 +239,7 @@ Style rules:
 
 Respond ONLY with JSON containing these keys:
 - "improved_text": the rewritten section as plain text. Use one line per bullet, starting with "- ".
-- "changes": list of objects with keys "original", "improved", and "reason", one per meaningful edit.
+- "changes": list of strings, one short sentence per meaningful edit saying what changed and why. Do not repeat the bullet text.
 - "keyword_suggestions": list of objects with keys "keyword" (a term from the job description) and "evidence" (an exact short quote from the resume that proves the candidate has it). Only include keywords you can quote evidence for.
 - "gaps_not_added": list of strings. Job requirements with no evidence in the resume.
 - "questions_for_candidate": list of strings. Information the candidate could add to make this section stronger truthfully."""
@@ -272,7 +272,8 @@ Your previous rewrite of this section was:
 An automatic check against the resume found claims that the resume does not support:
 {problems}
 
-Rewrite the section again. Remove each unsupported claim, or replace an unsupported number with a placeholder in square brackets. Keep everything that was supported."""
+Rewrite the section again. Remove each unsupported claim, or replace an unsupported number with a placeholder in square brackets. Keep everything that was supported.
+Respond ONLY with JSON containing the key "improved_text"."""
 
 
 # Passed to Ollama as a structured-output schema. Without it qwen3:4b sometimes
@@ -281,11 +282,8 @@ IMPROVE_SCHEMA = {
     "type": "object",
     "properties": {
         "improved_text": {"type": "string"},
-        "changes": {"type": "array", "items": {
-            "type": "object",
-            "properties": {"original": {"type": "string"}, "improved": {"type": "string"},
-                           "reason": {"type": "string"}},
-            "required": ["original", "improved", "reason"]}},
+        # short reasons only: repeating each bullet here roughly doubled the output (and the wait)
+        "changes": {"type": "array", "items": {"type": "string"}},
         "keyword_suggestions": {"type": "array", "items": {
             "type": "object",
             "properties": {"keyword": {"type": "string"}, "evidence": {"type": "string"}},
@@ -295,6 +293,15 @@ IMPROVE_SCHEMA = {
     },
     "required": ["improved_text", "changes", "keyword_suggestions", "gaps_not_added",
                  "questions_for_candidate"],
+}
+
+
+# The self-correction retry only needs the fixed text; the other fields are kept from the
+# first answer, so the retry generates far fewer tokens.
+FIX_SCHEMA = {
+    "type": "object",
+    "properties": {"improved_text": {"type": "string"}},
+    "required": ["improved_text"],
 }
 
 
@@ -346,9 +353,9 @@ def _clean_improvement(data: dict) -> dict:
     }
 
 
-def _ask(prompt: str) -> dict:
+def _ask(prompt: str, schema: dict = IMPROVE_SCHEMA) -> dict:
     for _ in range(llm.MAX_RETRIES + 1):
-        raw = llm.chat(prompt, system=IMPROVE_SYSTEM_PROMPT, schema=IMPROVE_SCHEMA)
+        raw = llm.chat(prompt, system=IMPROVE_SYSTEM_PROMPT, schema=schema)
         try:
             data = json.loads(raw)
         except json.JSONDecodeError:
@@ -384,8 +391,9 @@ def improve_section(resume: str, jd: str, section_text: str | None = None,
     # Self-correction: tell the model exactly what was unsupported and ask again.
     while issues and attempts <= max_fix_attempts:
         problems = "\n".join(f"- {i['detail']}" for i in issues)
-        result = _ask(prompt + FIX_TEMPLATE.format(previous=result["improved_text"],
-                                                   problems=problems))
+        fixed = _ask(prompt + FIX_TEMPLATE.format(previous=result["improved_text"],
+                                                  problems=problems), schema=FIX_SCHEMA)
+        result = {**result, "improved_text": fixed["improved_text"]}
         issues = check_grounding(result["improved_text"], resume, jd)
         attempts += 1
 

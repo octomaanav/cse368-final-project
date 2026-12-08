@@ -110,7 +110,7 @@ def test_keyword_report():
 def _reply(text, keywords=()):
     return json.dumps({
         "improved_text": text,
-        "changes": [{"original": "a", "improved": "b", "reason": "c"}],
+        "changes": ["Started with an action verb"],
         "keyword_suggestions": [{"keyword": k, "evidence": e} for k, e in keywords],
         "gaps_not_added": ["AWS"],
         "questions_for_candidate": ["How many users?"],
@@ -201,6 +201,23 @@ def test_structured_output_schema_is_sent(monkeypatch):
     improve.improve_section(STRONG, JD)
     assert seen["schema"] is improve.IMPROVE_SCHEMA
     assert "improved_text" in seen["schema"]["required"]
+
+
+def test_retry_asks_only_for_the_fixed_text(monkeypatch):
+    schemas = []
+    replies = [_reply("- Deployed a Flask API on AWS", [("Flask", "REST API in Flask")]),
+               json.dumps({"improved_text": "- Built a Flask API"})]
+
+    def chat(prompt, system=None, options=None, json_mode=False, schema=None):
+        schemas.append(schema)
+        return replies.pop(0)
+    monkeypatch.setattr(llm, "chat", chat)
+    out = improve.improve_section(STRONG, JD)
+    assert schemas == [improve.IMPROVE_SCHEMA, improve.FIX_SCHEMA]
+    assert out["improved_text"] == "- Built a Flask API" and out["grounding"]["passed"]
+    # fields the retry did not regenerate are kept from the first answer
+    assert out["keyword_suggestions"][0]["keyword"] == "Flask"
+    assert out["gaps_not_added"] == ["AWS"]
 
 
 # --- check_attribution ---------------------------------------------------------
