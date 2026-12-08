@@ -7,7 +7,7 @@ from backend.skills import display, find_skills, supported_skills
 def _bullets(items: list[str]) -> None:
     st.markdown("\n".join(f"- {i}" for i in items) if items else "—")
 
-
+# Render the model output into readable format
 def render_review(result: dict, resume: str) -> None:
     """Show the output of llm.analyze() (the core resume review)."""
     score = result["score"]
@@ -41,7 +41,7 @@ def render_review(result: dict, resume: str) -> None:
         lacking = find_skills(kw) - supported
         if lacking:
             names = ", ".join(display(s) for s in sorted(lacking))
-            lines.append(f"{kw} ⚠️ *your resume shows no evidence of {names}; only add it if true*")
+            lines.append(f"{kw} *your resume shows no evidence of {names}; only add it if true*")
         else:
             lines.append(kw)
     _bullets(lines)
@@ -165,9 +165,8 @@ def render_improvement_assistant(resume: str, jd: str, key: str = "improve") -> 
     if res and res["section"] == choice:
         _show_result(res)
 
-
+#Puts file text into text box using session state
 def _load_upload(kind: str) -> None:
-    """file_uploader callback: put the uploaded file's text into the matching text box."""
     f = st.session_state.get(f"{kind}_file")
     if f is None:
         return
@@ -177,9 +176,8 @@ def _load_upload(kind: str) -> None:
     except extract.ExtractError as e:
         st.session_state[f"{kind}_msg"] = ("error", f"{f.name}: {e}")
 
-
+#Custom component for text box and file uploader, uses session state to paste text from file into the text box
 def _input_block(col, kind: str, label: str) -> str:
-    """Upload a file or paste text; uploaded text is shown in the box so it can be edited."""
     with col:
         st.subheader(label)
         st.file_uploader(f"Upload {label.lower()} (PDF, DOCX, or TXT)",
@@ -195,6 +193,7 @@ def _input_block(col, kind: str, label: str) -> str:
 
 
 def main() -> None:
+    #Build page layout
     st.set_page_config(page_title="Resume Reviewer", layout="wide")
     st.title("Resume Reviewer")
     st.caption("Compare a resume with a job description using a local LLM, then improve "
@@ -212,7 +211,7 @@ def main() -> None:
             with st.spinner("Reviewing with the local LLM (this can take 10-30 seconds)..."):
                 st.session_state["review"] = {"inputs": (resume, jd),
                                               "result": llm.analyze(resume, jd)}
-            st.session_state.pop("improve_result", None)   # old rewrite belongs to old inputs
+            st.session_state.pop("improve_result", None)
         except llm.LLMError as e:
             st.error(str(e))
 
